@@ -1,18 +1,30 @@
 **EXP:2   Fitting Poisson distribution**
+
+
 **Aim:**
+
+
 To fit Poisson distribution for the arrival of objects per minute from the feeder
 
 **Software required:**
+
+
 Python and Visual component tool
 
 **Theory:**
+
+
 The Poisson distribution is the discrete probability distribution of the number of events occurring in a given time period, given the average number of times the event occurs over that time period.
 
 1.An event can occur any number of times during a time period.
 2.Events occur independently. I
 3.The rate of occurrence is constant.
 4.The probability of an event occurring is proportional to the length of the time period.
+
+
 **Procedure :**
+
+<img width="907" height="305" alt="Screenshot 2026-12-06 223353" src="https://github.com/user-attachments/assets/f529817e-c2a3-4a69-8be7-90b7633668c4" />
 
 
 **Program:**
